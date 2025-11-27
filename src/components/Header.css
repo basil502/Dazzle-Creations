@@ -40,11 +40,11 @@ header {
 }
 
 .logo-text {
-  font-size: 26px;
-  color: #d4af37; /* Gold */
-  margin: 0;
-  font-weight: 600;
-  letter-spacing: 0.5px;
+    font-size: 35px;
+    color: #d4af37;
+    margin: 20px;
+    font-weight: 700;
+    letter-spacing: 3.5px;
 }
 
 /* ============================
