@@ -1,0 +1,73 @@
+.footer {
+  width: 100%; /* Full width */
+  height: 190px; /* Fixed height */
+  background-color: #f7e7e0; /* Soft light peach */
+  border-top: 2px solid rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 20px; /* Optional inner spacing */
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+/* Container inside footer */
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  color: #1a1a1a; /* Soft black */
+  text-align: center;
+}
+
+/* Brand styling */
+.footer-brand h2 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #b76e79; /* Rose gold */
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Navigation links */
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #1a1a1a;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #b76e79; /* Rose gold hover */
+  text-shadow: 0 0 3px rgba(183, 110, 121, 0.5);
+}
+
+/* Copyright */
+.footer-copy p {
+  font-size: 14px;
+  color: #555;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+
+  .footer-brand h2 {
+    font-size: 20px;
+  }
+}

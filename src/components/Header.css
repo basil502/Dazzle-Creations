@@ -1,0 +1,94 @@
+header {
+  width: 100%;
+  position: fixed; /* Fix at top */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header {
+  width: 100%;
+  height: 80px;
+  background-color: #111111; /* Black */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    height: 70px;
+    padding: 0 20px;
+  }
+}
+
+/* ============================
+   LOGO AREA
+============================ */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 26px;
+  color: #d4af37; /* Gold */
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ============================
+   NAVIGATION LINKS
+============================ */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fafafa; /* White */
+  font-size: 17px;
+  transition: 0.25s ease-in-out;
+  padding-bottom: 3px;
+}
+
+.nav-links li a:hover {
+  color: #d4af37; /* Gold hover */
+  border-bottom: 2px solid #d4af37;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 768px) {
+  .header {
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links li a {
+    font-size: 15px;
+  }
+}

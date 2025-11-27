@@ -1,0 +1,58 @@
+/* Make sure main content is pushed below the fixed header.
+   Use the same height as the header (80px desktop, 68px mobile). */
+.main-content {
+  padding-top: 100px; /* a bit more than header height for breathing room */
+  padding-left: 20px;
+  padding-right: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #fafafa;
+  text-align: center;
+  min-height: calc(100vh - 100px);
+  box-sizing: border-box;
+}
+
+/* Hero title */
+.main-content h2 {
+  font-size: 40px;
+  margin: 6px 0 14px;
+  color: #d4af37; /* gold */
+}
+
+/* Subheading / paragraph */
+.main-content p {
+  font-size: 18px;
+  color: #cfcfcf;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* Primary button */
+.btn-primary {
+  background: #d4af37;
+  color: #111111;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-primary:hover {
+  background: #c49b2f;
+}
+
+/* Small responsive tweaks */
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 84px; /* slightly more on mobile so header doesn't overlap */
+  }
+
+  .main-content h2 {
+    font-size: 28px;
+  }
+  .main-content p {
+    font-size: 15px;
+  }
+}
